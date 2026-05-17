@@ -28,6 +28,7 @@ import WorkerPerformance from './pages/Owner/WorkerPerformance';
 import StockRequestManagement from './pages/Owner/StockRequestManagement';
 import Reports from './pages/Owner/Reports';
 import Vendor from './pages/Owner/Vendor';
+import AIProcurementPanel from './pages/Owner/AIProcurementPanel';
 
 // Common Pages
 import NotFound from './pages/NotFound';
@@ -256,6 +257,15 @@ function App() {
 
                     <Vendor />
                         } 
+              />
+
+              <Route 
+                path="/owner/ai-procurement" 
+                element={
+                  <ProtectedRoute requiredRole="owner">
+                    <AIProcurementPanel />
+                  </ProtectedRoute>
+                } 
               />
 
               <Route 

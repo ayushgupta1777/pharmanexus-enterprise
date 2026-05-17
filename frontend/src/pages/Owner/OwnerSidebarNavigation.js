@@ -5,7 +5,7 @@ import {
   ShoppingCart, AlertTriangle, Settings, LogOut, Menu, X,
   ClipboardList, UserCheck, Pill, PackageSearch, BarChart3,
   Clock, Bell, Shield, HelpCircle, ChevronRight, Home,
-  Radius
+  Radius, Brain
 } from 'lucide-react';
 import '../../Styling/pages/Owner/OwnerSidebarNavigationPremium.css';
 import { ownerService } from '../../services/ownerService';
@@ -96,6 +96,13 @@ const OwnerSidebarNavigation = ({ currentPage = 'dashboard' }) => {
           label: 'Suppliers',
           icon: Package,
           path: '/owner/suppliers',
+          badge: null
+        },
+        {
+          id: 'ai-procurement',
+          label: 'AI Procurement',
+          icon: Brain,
+          path: '/owner/ai-procurement',
           badge: null
         }
       ]

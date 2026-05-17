@@ -3,6 +3,7 @@ const express = require('express');
 const router = express.Router();
 const authMiddleware = require('../middleware/authMiddleware');
 const ownerController = require('../controllers/ownerController');
+const aiProcurementController = require('../controllers/aiProcurementController');
 
 // Get auth functions
 const authFile = require('../middleware/authMiddleware.js');
@@ -96,6 +97,9 @@ router.patch('/stock-requests/:requestId/received', ownerController.markStockRec
 
 router.post('/medicines/bulk-import', ownerController.bulkImportMedicines);
 
+// ===== AI PROCUREMENT ORCHESTRATION ROUTES =====
+router.post('/ai-procurement/run/:tabletId', aiProcurementController.runProcurementAudit);
+router.post('/ai-procurement/run-all', aiProcurementController.auditAllLowStock);
 
 module.exports = router;
 

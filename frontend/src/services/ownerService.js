@@ -637,6 +637,14 @@ async markStockReceived(requestId, data) {
   }
 }
 
+// ===== AI PROCUREMENT METHODS =====
+async runAIProcurement(tabletId, budgetLimit = 5000) {
+  return await this.api.post(`/ai-procurement/run/${tabletId}`, { budgetLimit });
+}
+
+async runAIProcurementBulk(budgetLimitPerItem = 3000) {
+  return await this.api.post('/ai-procurement/run-all', { budgetLimitPerItem });
+}
 
 }
 
