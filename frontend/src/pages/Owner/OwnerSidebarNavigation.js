@@ -235,8 +235,8 @@ const OwnerSidebarNavigation = ({ currentPage = 'dashboard' }) => {
                   <img src={premiumLogo} alt="PharmaCare Logo" />
                 </div>
             <div className="owner-nav-logo-text">
-              <h2>MEDICAL STORES</h2>
-              <span>Admin Portal</span>
+              <h2>PharmaNexus</h2>
+              <span>Enterprise Portal</span>
             </div>
           </div>
         </div>

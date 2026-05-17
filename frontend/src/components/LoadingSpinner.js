@@ -32,9 +32,9 @@ const LoadingSpinner = ({
                 <div className="app-logo">
                   <img src={premiumLogo} alt="PharmaCare Logo" />
                 </div>
-                <h1 className="ls-title">MD TAMRAKAR</h1>
+                 <h1 className="ls-title">PharmaNexus</h1>
               </div>
-              <p className="ls-subtitle">MEDICAL STORES</p>
+              <p className="ls-subtitle">ENTERPRISE</p>
             </div>
           )}
 

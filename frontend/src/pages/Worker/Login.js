@@ -58,9 +58,9 @@ const WorkerLogin = () => {
             </div>
 
 
-            <h1 className="worker-login-premium-logo-text">MD TAMRAKAR </h1>
+            <h1 className="worker-login-premium-logo-text">PharmaNexus</h1>
           </div>
-          <h2 className="worker-login-premium-title">MEDICAL STORES</h2>
+          <h2 className="worker-login-premium-title">ENTERPRISE</h2>
           <p className="worker-login-premium-subtitle">
             Sign in to your worker account to start managing orders
           </p>

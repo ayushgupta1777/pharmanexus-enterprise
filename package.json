@@ -1,7 +1,7 @@
 {
-  "name": "pharma-monitoring-web-app",
+  "name": "pharmanexus-enterprise",
   "version": "1.0.0",
-  "description": "Monorepo for Pharma Monitoring Web App (PMWA)",
+  "description": "Enterprise-grade Monorepo for PharmaNexus Enterprise (PNE)",
   "private": true,
   "scripts": {
     "install:all": "npm install --prefix ND_PMWA && npm install --prefix frontend",
