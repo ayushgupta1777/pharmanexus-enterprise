@@ -145,9 +145,9 @@ const WorkerDashboard = () => {
 
               <div className="worker-premium-title-group">
                 <h1 className="worker-premium-title">
-                     PharmaNexus                </h1>
+                    MD TAMRAKAR                </h1>
                 <p className="worker-premium-subtitle">
-                   ENTERPRISE
+                  MEDICAL STORES
                 </p>
               </div>
             </div>

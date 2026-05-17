@@ -56,9 +56,9 @@ const OwnerLogin = () => {
             </div>
             
                         {/* </div> */}
-            <h1 className="login-premium-brand-name">PharmaNexus</h1>
+            <h1 className="login-premium-brand-name">MD TAMRAKAR</h1>
           </div>
-          <h2 className="login-premium-title">ENTERPRISE</h2>
+          <h2 className="login-premium-title">MEDICAL STORES</h2>
           <p className="login-premium-subtitle">
             Sign in to your admin account to manage your pharmacy
           </p>

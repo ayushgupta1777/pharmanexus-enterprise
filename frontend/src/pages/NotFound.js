@@ -13,7 +13,7 @@ const NotFound = () => {
         {/* Logo */}
         <div className="nf-logo">
           <Package className="nf-logo-icon" />
-          <h1 className="nf-logo-text">PharmaNexus Enterprise</h1>
+          <h1 className="nf-logo-text">MD TAMRAKAR MEDICAL STORES</h1>
         </div>
 
         {/* 404 Error */}
