@@ -30,8 +30,25 @@ const CORS_ORIGIN = process.env.CORS_ORIGIN || '*';
 const NODE_ENV = process.env.NODE_ENV || 'development';
 
 // Middleware
+const allowedOrigins = CORS_ORIGIN.split(',').map(o => o.trim());
+
 app.use(cors({
-  origin: CORS_ORIGIN,
+  origin: (origin, callback) => {
+    // Allow requests with no origin (like mobile apps, curl, postman)
+    if (!origin) return callback(null, true);
+    
+    // Check if the origin matches allowed origins, a wildcard, or local dev localhost origin
+    const isAllowed = allowedOrigins.includes(origin) || 
+                      allowedOrigins.includes('*') ||
+                      (NODE_ENV === 'development' && (origin.startsWith('http://localhost:') || origin.startsWith('http://127.0.0.1:')));
+                      
+    if (isAllowed) {
+      callback(null, true);
+    } else {
+      console.warn(`Blocked by CORS: ${origin}`);
+      callback(new Error('Not allowed by CORS'));
+    }
+  },
   credentials: true
 }));
 
