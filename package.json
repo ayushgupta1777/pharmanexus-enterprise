@@ -1,0 +1,15 @@
+{
+  "name": "pharma-monitoring-web-app",
+  "version": "1.0.0",
+  "description": "Monorepo for Pharma Monitoring Web App (PMWA)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix ND_PMWA && npm install --prefix frontend",
+    "backend": "npm start --prefix ND_PMWA",
+    "frontend": "npm start --prefix frontend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

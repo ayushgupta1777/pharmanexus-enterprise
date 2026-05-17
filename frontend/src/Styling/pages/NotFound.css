@@ -1,0 +1,138 @@
+/* Wrapper */
+.nf-wrapper {
+  min-height: 100vh;
+  background: #f9fafb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* Card */
+.nf-card {
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Logo */
+.nf-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.nf-logo-icon {
+  width: 48px;
+  height: 48px;
+  color: #2563eb;
+}
+
+.nf-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Error Section */
+.nf-error-code {
+  font-size: 96px;
+  font-weight: 800;
+  color: #d1d5db;
+  margin-bottom: 8px;
+}
+
+.nf-error-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.nf-error-desc {
+  font-size: 15px;
+  color: #6b7280;
+  margin-bottom: 32px;
+}
+
+/* Buttons */
+.nf-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.nf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+/* Back Button */
+.nf-btn-back {
+  background: #4b5563;
+  color: #fff;
+}
+
+.nf-btn-back:hover {
+  background: #374151;
+}
+
+/* Role Buttons */
+.nf-role-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.nf-btn-worker {
+  background: #2563eb;
+  color: #fff;
+}
+
+.nf-btn-worker:hover {
+  background: #1d4ed8;
+}
+
+.nf-btn-owner {
+  background: #7c3aed;
+  color: #fff;
+}
+
+.nf-btn-owner:hover {
+  background: #6d28d9;
+}
+
+/* Help Section */
+.nf-help {
+  margin-top: 32px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.nf-help-links {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.nf-help-links a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.nf-help-links a:hover {
+  text-decoration: underline;
+}
